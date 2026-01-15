@@ -1,0 +1,69 @@
+- name: Glance
+  hide-desktop-navigation: true
+
+  columns:
+    - size: small
+      widgets:
+        - type: server-stats
+          hide-header: true
+          servers:
+            - type: local
+              name: Lucia
+
+        - type: markets
+          hide-header: true
+          markets:
+            - symbol: ${LOCAL_CURRENCY_SYMBOL}
+              name: ${LOCAL_CURRENCY_NAME}
+            - symbol: BTC-USD
+              name: Bitcoin
+            - symbol: NVDA
+              name: NVIDIA
+            - symbol: TSM
+              name: Chip Maker
+            - symbol: TTWO
+              name: GTA 6
+
+    - size: full
+      widgets:
+        - type: docker-containers
+          hide-header: true
+
+        - type: videos
+          hide-header: true
+          style: horizontal-cards
+          channels:
+            - UCIabPXjvT5BVTxRDPCBBOOQ # Dani
+            - UCR-DXc1voovS8nhAvccRZhg # Jeff Geerling
+            - UCV_neMqNISaN3HEoI32hDGg # Rick's F1 Addiction
+            - UCZXW8E1__d5tZb-wLFOt8TQ # Bog
+            - UC_0CVCfC_3iuHqmyClu59Uw # ETA Prime
+            - UCPGrgwfbkjTIgPoOh2q1BAg # David Ondrej
+            - UCUQo7nzH1sXVpzL92VesANw # DIY Perks
+            - UCPUe9uOcp1UMpVi6Vll60Jw # Garbaj
+            - UCZDjXq7k3hHKkU_GdDbyPzg # Ghost of Youtube
+
+        - type: group
+          max-columns: 3
+          widgets:
+            - type: reddit
+              subreddit: technology
+              style: horizontal-cards
+              show-thumbnails: true
+
+            - type: reddit
+              subreddit: selfhosted
+              style: horizontal-cards
+              show-thumbnails: true
+
+    - size: small
+      widgets:
+        - type: weather
+          hide-header: true
+          location: ${LOCATION}
+          units: metric # alternatively "imperial"
+          hour-format: 12h # alternatively "24h"
+          hide-location: false
+
+        - type: calendar
+          hide-header: true
